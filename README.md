@@ -55,7 +55,7 @@ Join our Telegram channel for updates, tips, and discussion:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/MCP-BloodHound.git
+   git clone https://github.com/MorDavid/BloodHound-MCP-AI.git
    cd MCP-BloodHound
    ```
 
