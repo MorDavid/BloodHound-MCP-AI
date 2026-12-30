@@ -56,7 +56,7 @@ Join our Telegram channel for updates, tips, and discussion:
 1. Clone this repository:
    ```bash
    git clone https://github.com/MorDavid/BloodHound-MCP-AI.git
-   cd MCP-BloodHound
+   cd BloodHound-MCP-AI
    ```
 
 2. Install dependencies:
